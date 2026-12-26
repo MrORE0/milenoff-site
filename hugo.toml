@@ -1,7 +1,7 @@
 baseURL = 'https://milenoff.com/'
 locale = 'en'
 theme = "JuiceBar"
-title = "JuiceBar"
+title = "milenoff"
 
 [params]
 author = "Mert Milenov"
