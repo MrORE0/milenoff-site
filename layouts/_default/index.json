@@ -1,0 +1,6 @@
+{{- /* Search index (home page JSON output). Rewritten as valid JSON: the theme's copy had its template tags broken across lines. */ -}}
+{{- $index := slice -}}
+{{- range .Site.RegularPages -}}
+  {{- $index = $index | append (dict "title" .Title "tags" .Params.tags "categories" .Params.categories "contents" .Plain "permalink" .Permalink "date" .Date "section" .Section) -}}
+{{- end -}}
+{{- $index | jsonify -}}

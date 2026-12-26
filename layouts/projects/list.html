@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div class="single-container is-centered">
+    <div class="archive article-content projects-list">
+        <h1 class="title is-1">{{ .Title }}</h1>
+        {{ with .Content }}<div class="content">{{ . }}</div>{{ end }}
+
+        {{ range .Pages.ByWeight }}
+        <article class="project-item">
+            <h2 class="project-title"><a href="{{ .Permalink }}" class="hover-underline-animation">{{ .Title }}</a></h2>
+            {{ with .Params.tech }}<p class="project-tech">{{ delimit . " · " }}</p>{{ end }}
+            {{ with .Description }}<p class="project-desc">{{ . }}</p>{{ end }}
+        </article>
+        {{ end }}
+    </div>
+</div>
+{{ end }}

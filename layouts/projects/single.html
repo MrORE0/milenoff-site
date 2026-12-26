@@ -1,0 +1,22 @@
+{{ define "main" }}
+<div class="single-container">
+    <div class="archive">
+        <h1 class="title is-1">{{ .Title }}</h1>
+        <div class="title subtitle heading is-6">
+            {{ with .Description }}<p>{{ . }}</p>{{ end }}
+            {{ with .Params.tech }}<p>{{ delimit . " · " }}</p>{{ end }}
+            {{ $links := slice }}
+            {{ with .Params.github }}{{ $links = $links | append (dict "url" . "label" "Source") }}{{ end }}
+            {{ with .Params.demo }}{{ $links = $links | append (dict "url" . "label" "Live demo") }}{{ end }}
+            {{ with .Params.article }}{{ $links = $links | append (dict "url" . "label" "Article") }}{{ end }}
+            {{ with $links }}
+            <p>{{ range $i, $l := . }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>{{ end }}</p>
+            {{ end }}
+        </div>
+        <div class="content article-content">
+            {{ .Content }}
+        </div>
+        <p><a href="{{ "projects/" | relURL }}">&larr; All projects</a></p>
+    </div>
+</div>
+{{ end }}

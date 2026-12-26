@@ -1,0 +1,12 @@
+{{- /*
+  Mention someone with a link.
+  Usage:  {{< mention "Name" "https://link" >}}
+     or:  {{< mention name="Name" link="https://link" >}}
+*/ -}}
+{{- $name := .Get "name" | default (.Get 0) -}}
+{{- $link := .Get "link" | default (.Get 1) -}}
+{{- with $link -}}
+<a class="mention" href="{{ . }}" target="_blank" rel="noopener" style="font-weight:600;">@{{ $name }}</a>
+{{- else -}}
+<span class="mention" style="font-weight:600;">@{{ $name }}</span>
+{{- end -}}
