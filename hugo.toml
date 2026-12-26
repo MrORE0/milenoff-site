@@ -11,7 +11,7 @@ paginate = 5
 mainSections = ["post"]
 
 Title = "Mert Milenov"
-content = "Hello everyone, feel free to look around..."
+content = "Hello and welcome, feel free to look around..."
 imageUrl = ""      # theme default points at a missing file; set to "/images/avatar.jpg" once static/images/avatar.jpg exists
 # To add a new social icon (More social icons can be found in JuiceBar\layouts\partials\svg.html.)
 [[params.social]]
