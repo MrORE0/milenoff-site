@@ -6,13 +6,13 @@ title = "JuiceBar"
 [params]
 author = "Mert Milenov"
 description = "My site description"
-authorImage = "/images/profile.jpg"
+# authorImage = "/images/profile.jpg"   # uncomment once static/images/profile.jpg exists
 paginate = 5
 mainSections = ["post"]
 
 Title = "Mert Milenov"
 content = "Hello everyone, feel free to look around..."
-imageUrl = "/images/avatar.jpg"
+# imageUrl = "/images/avatar.jpg"       # uncomment once static/images/avatar.jpg exists
 # To add a new social icon (More social icons can be found in JuiceBar\layouts\partials\svg.html.)
 [[params.social]]
 name = "github"
